@@ -1,0 +1,267 @@
+# # list = []
+
+# # list.append()
+# # list.extend()
+# # list.insert()
+# # list.remove()
+# # list.pop()
+# # list.copy()
+# # list.clear()
+# # list.index()
+# # list.count()
+# # list.sort()
+# # list.reverse()
+
+# # from collections import deque
+
+# # temp_list = deque([1,2,3])
+# # temp_list.append(4)
+# # temp_list.appendleft(0)
+# # print(temp_list)
+# # print(temp_list.pop())
+# # print(temp_list.popleft())
+# # print(temp_list)
+# # temp_list.extend([12,13])
+# # temp_list.extendleft([-2, -1])
+# # print(temp_list)
+# # print(temp_list.rotate(1))
+# # print(temp_list)
+# # print(temp_list.reverse())
+# # print(temp_list)
+
+# # next_list = temp_list.copy()
+# # print(id(temp_list) == id(next_list))
+# # print(ord("a"))
+
+# # print("a" < "A")
+# # print(next_list.maxlen)
+# # print(temp_list.maxlen)
+# # print(next_list.count(1))
+# # print(next_list.insert(3, 100))
+# # print(next_list)
+# # print(temp_list)
+# # print(next_list.remove(100))
+# # print(next_list)
+
+# # print(len(next_list))
+# # print(reversed(next_list))
+# # print(next_list)
+
+
+# # list comprehensions
+# # squares = []
+# # for x in range(10):
+# #     squares.append(x**2)
+
+# # print(squares)
+
+# # next_squares = [x**2 for x in range(10)]
+# # temp = [[x,y] for x in range(10) for y in range(5) if x == y]
+# # print(next_squares)
+# # print(temp)
+
+# # squares = map(lambda x:x**2, [10, 20, 30, 40])
+# # print(set(squares))
+# # print(tuple(squares))
+
+# # def mult(x):
+# #     return x+2
+
+# # temp_list = [1,2,3,43,4]
+# # add_by_2 = set(map(mult, temp_list))
+# # print(list(map(lambda x: x+2, temp_list)))
+# # print(add_by_2)
+
+# # temp = [x**2 for x in range(10)]
+# # temp2 = {x for x in temp}
+# # temp3 = (x for x in temp)
+# # print(temp)
+# # print(temp2)
+# # print(tuple(temp3)[2])
+
+# # st = "ssanjiv"
+# # print([x.capitalize() for x in st])
+# # temp5 = ["jsid", "          ", "jdif","hero"]
+# # print([el for el in temp5 if el.isspace() == False])
+
+# # temp = [[1,2], [3,4], [5,6], [7,6,7], [12,232,3,123,2,3,]]
+# # print([el for els in temp for el in els])
+# matrix = [
+#     [1, 2, 3, 4],
+#     [5, 6, 7, 8],
+#     [9, 10, 11, 12],
+# ]
+
+# # transposeM = [[row[i] for row in matrix] for i in range(len(matrix[0]))]
+# # print(transposeM)
+# # temp = [[col * row for col in range(3)] for row in range(3)]
+# # print(temp)
+
+# print([[row for row in matrix] for i in range(3)])
+
+# print([[col for col in matrix] for row in matrix])
+
+
+# temp=[]
+
+# for row in matrix:
+#     temp_row = []
+#     for col in matrix:
+#         temp_row.append(col)
+#     temp.append(temp_row)
+#     break
+
+# print(temp)
+
+# matrix = [
+#     [1, 2, 3, 4],
+#     [5, 6, 7, 8],
+#     [9, 10, 11, 12],
+# ]
+
+# transpose = []
+
+# for i in range(len(matrix[0])):
+#     temp_row = []
+#     for row in matrix:
+#         temp_row.append(row[i])
+#     transpose.append(temp_row)
+
+# print(transpose)
+
+# transpose_2 = []
+
+# for i in range(4):
+#     transpose_2.append([row[i] for row in matrix])
+
+# print(transpose_2)
+
+# transpose_3 = [[row[i] for row in matrix] for i in range(4)]
+# print(transpose_3)
+
+# print(list(zip(*transpose_3)))
+# print(*transpose_3)
+
+# a = [1,2,3,4]
+# del a[:]
+# print(a)
+
+# ob = {
+#     (1,23,3): 3,
+# }
+
+# print(ob[(1,23,3)])
+
+# t = 1,
+# another_t = (1,2,3,t)
+# (x,e,_,_) = another_t
+# print(type(t))
+# print(another_t)
+# print(x)
+
+# val = [1,2,3,4,5,6]
+# (s,b,*temp) = val
+# print(s)
+
+# basket = {'apple', 'orange', 'apple', 'pear', 'orange', 'banana'}
+# print(basket)
+
+# print('orange' in basket)
+
+# a = set("sjsjjvjsijdifeeeefssse")
+# b = set("asjie")
+# print(a)
+# print(a - set("jse"))
+# print(a | b)
+# print(a & b)
+# print(a ^ b)
+
+# print({x for x in a if x not in "abcuoiuoiuoi"})
+
+# c = (a,)
+# print(c.count(a))
+# print(c.index(a))
+# print(c[0])
+
+
+# s = {1,2,3,4,4,4,43,}
+# print(s)
+# s |= {3,39,29}
+# s2 = {1,2,3,4, 23}
+# s3 = {1,2,3,4}
+# s4 = {6,7,8}
+
+# print(s)
+# print(s2 < s)
+# print(s2 <= s)
+# print(s >= s2)
+# print(s > s2)
+# print(s2 > s3)
+
+# print(2 in s3)
+# print(len(s))
+# print(s.isdisjoint(s4))
+# print(s - s2)
+# print(s & s2)
+# print(s | s2)
+# print(s3 | s4)
+# print(s ^ s2)
+
+# s ^= s2
+# print(s)
+# print(s4)
+# print(s4.add(10))
+# print(s4.remove(8))
+# print(s4.pop())
+# print(s4.remove(6))
+# print(s4.discard(7))
+# s4.add(100)
+# s4.clear()
+# print(s4)
+# print(len(s4))
+
+# d1 = {1:2, 2:3}
+# d3 = {1:2, 2:2}
+# print(d1 == d3)
+
+# a = dict(one=1, two= 2, three=3)
+# print(dict(zip(('one', 'two', 'three'),(1,2,3))))
+# print(dict([('one', 1), ('two', 2), ('three', 3)]))
+# a['four'] = 4
+# del a['two']
+# print(list(a))
+# print(a.values())
+# print(sorted(a))
+
+# class Counter(dict):
+#     def __missing__(self, key):
+#         return 0
+    
+# c = Counter()
+# print(c[0])
+# c['red'] += 1
+# print(c)
+
+# d = {1:2, 2:3}
+# print(next(iter(d.values())))
+# print({x:x**2 for x in range(10)})
+
+# knights = {'gallahad': 'the pure', 'robin': 'the brave'}
+# for k, v in enumerate(knights):
+#     print(k,v)
+
+# questions = ['name', 'quest', 'favorite color']
+# answers = ['lancelot', 'the holy grail', 'blue']
+
+# for q, a in zip(questions, answers):
+#     print(q, a)
+
+# for q in reversed(questions):
+#     print(q)
+
+# for k in sorted(questions):
+#     print(k)
+
+
+a = "" or 0 or "Se"
+print(a)
